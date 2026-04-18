@@ -19,6 +19,7 @@ OR check if (N % 400 == 0)
 
 If either condition is true → it's a leap year.
 
+
 💻 Java Implementation
 class Solution {
     static boolean isLeap(int N) {
@@ -40,6 +41,7 @@ Year	Output	Explanation
 ⚡ Time & Space Complexity
 Time Complexity: O(1)
 Space Complexity: O(1)
-✍️ Author
 
+
+✍️ Author
 Sanjeev Sharma
